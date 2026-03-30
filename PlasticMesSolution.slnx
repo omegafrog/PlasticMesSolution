@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../PlasticMes.MitsubishiSimulator/PlasticMes.MitsubishiSimulator.csproj" />
+  <Project Path="../PlasticMesTest/PlasticMesTest.csproj" />
+  <Project Path="PlasticMesSolution.csproj" />
+</Solution>
